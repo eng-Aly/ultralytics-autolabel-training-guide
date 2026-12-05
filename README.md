@@ -23,18 +23,6 @@ This guide walks through a complete object-detection workflow:
 - **Fine-tune** your own YOLO model, or start from an official one, using those labels.
 - **Train on Google Colab** with a free T4 GPU while metrics stream back to the Ultralytics Platform.
 
-```mermaid
-flowchart LR
-    A[Raw photos] --> B[Create dataset<br/>on Ultralytics Platform]
-    B --> C[Name your classes<br/>e.g. red_box]
-    C --> D[Auto-annotate<br/>with VLM1]
-    D --> E[New Model:<br/>copy local command]
-    E --> F[Colab notebook<br/>T4 GPU]
-    F --> G[Results stream back<br/>to your Platform project]
-
-    style D fill:#ddff00,stroke:#111F68,color:#111F68
-    style F fill:#F9AB00,stroke:#111F68,color:#111F68
-```
 
 ---
 
